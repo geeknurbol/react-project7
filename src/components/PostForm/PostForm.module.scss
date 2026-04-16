@@ -1,0 +1,38 @@
+.postForm {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 40px 100px
+    
+}
+.postBtn {
+    width: 120px;
+    height: 30px;
+    margin: 30px auto;
+    color: rgb(248, 246, 246);
+    background-color: rgb(49, 39, 99);
+    border-radius: 5%;
+}
+
+.postInput {
+    margin-left: 8px;
+    margin-bottom: 8px;
+}
+.postLabel {
+    color: white;
+}
+.postTitle {
+    margin-top: 10px;
+}
+
+.postSuccess {
+    color: green;
+}
+
+:global(.ant-spin-nested-loading) {
+  background: transparent !important;
+}
+
+:global(.ant-spin-container::after) {
+  background: transparent !important;
+}
